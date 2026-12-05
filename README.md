@@ -1,5 +1,5 @@
 <!-- 🔥 BANNER -->
-![banner](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Ujjwal%20|%20DevOps%20Engineer&fontSize=35&fontColor=ffffff)
+![banner](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Ujjwal%20|%20Cloud%20Engineer&fontSize=35&fontColor=ffffff)
 
 # 🧠 System Booting...
 

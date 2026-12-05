@@ -14,7 +14,7 @@
 
 ## 👋 Intro
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?color=00F7FF&lines=DevOps+Engineer;Cloud+Engineer;AWS+%7C+Terraform+%7C+Docker;CI%2FCD+Automation)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?color=00F7FF&lines=Cloud+Engineer;Cloud+Engineer;AWS+%7C+Terraform+%7C+Docker;CI%2FCD+Automation)
 
 ---
 

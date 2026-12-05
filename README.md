@@ -5,7 +5,7 @@
 
 > Initializing: Ujjwal.exe  
 🟢 Status: Online  
-☁️ Role: DevOps & Cloud Engineer  
+☁️ Role:  Cloud Engineer  
 🚀 Mission: Automating infrastructure, scaling systems & ensuring high availability  
 
 ⚡ “I don't just deploy code, I build systems that scale.”
